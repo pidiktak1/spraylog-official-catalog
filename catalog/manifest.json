@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshot": "2026-12-08",
+  "snapshot": "2026-12-09",
   "products": 6789,
   "file": "official-pesticides.js",
   "gzip": "official-pesticides.js.gz"
